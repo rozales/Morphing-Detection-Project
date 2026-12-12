@@ -1,0 +1,10 @@
+# Local tool data and secrets - never commit
+.claude/
+.claude.json
+.claude.json.backup
+.env
+*.env
+
+# Python cache
+__pycache__/
+*.pyc
